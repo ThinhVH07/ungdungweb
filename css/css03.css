@@ -1,0 +1,68 @@
+body{
+    display: flex;
+    margin: 0;
+}
+/*Side bar*/
+.side-bar{
+    width: 220px;
+    background-color: #291d96;
+    color: white;
+    height: 100vh;
+    padding: 5px;
+}
+.side-bar ul{
+    list-style-type: none;
+    padding: 5px;
+}
+.side-bar li{
+    padding :10px 0px;
+}
+/*Main Content*/
+.main-content{
+    flex: 1;
+    background-color: #eee;
+    padding: 10px;
+}
+.cards{
+    display: flex;
+    gap: 20px;
+    margin: 20px 0px;
+}
+.card {
+    background-color: #fff;
+    padding:15px 20px;
+    border-radius: 7px;
+    flex :1;
+
+}
+.card .label{
+    font-weight: bold;
+    font-size: 22px;
+}
+.card .number{
+    font-size: 20px;
+}
+/* User table*/
+table.user-table{
+    width: 100%;
+    background-color: #fff;
+    border-collapse: collapse;
+    box-shadow: 0 1px 10px #ddd;
+}
+table.user-table th{
+    text-align: left;
+    background-color: #291d96;
+    padding: 10px;
+    color: #ddd;
+}
+table.user-table tr{
+    padding: 10px;
+    border-bottom: 1px solid #291d96;
+    border-left: 1px solid #291d96;
+}
+.status.active{
+    color: green;
+}
+.status.locked{
+    color: rgb(219, 77, 33);
+}

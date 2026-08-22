@@ -1,0 +1,21 @@
+.shadow-heading{
+    text-shadow: 3px 10px 2px #0009;
+}
+.capitalize{
+    text-transform: capitalize;
+    text-align: center;
+}
+.uppercase-text{
+    text-transform: uppercase;
+    text-align: right;
+}
+.lower-text{
+    text-transform: lowercase;
+}
+.dropcap-paragraph::first-letter{
+    font-size: 40px;
+    font-weight: bold;
+}
+.dropcap-paragraph::first-line{
+    font-weight: bold;
+}

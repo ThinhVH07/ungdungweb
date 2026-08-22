@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ch03 - BT02</title>
+    <link rel="stylesheet" href="../css/css02.css">
+</head>
+<body>
+    <h2 class="title">CÁC SỰ KIỆN TRONG THÁNG 12/2025</h2>
+    
+    <table class="event-table">
+        <thead>
+            <tr>
+                <th>SỰ KIỆN</th>
+                <th>ĐỊA ĐIỂM</th>
+                <th>THỜI GIAN</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Hội thi tay nghề điêu khắc</td>
+                <td>Tây Ninh</td>
+                <td>Từ ngày 01-04 tháng 12/2025</td>
+            </tr>
+            <tr>
+                <td>Triển lãm tranh sơn mài</td>
+                <td>Bình Dương</td>
+                <td>Từ ngày 10-15 tháng 12/2025</td>
+            </tr>
+            <tr>
+                <td>Hội thi bánh dân gian Nam Bộ</td>
+                <td>Vĩnh Long</td>
+                <td>Từ ngày 15-20 tháng 12/2025</td>
+            </tr>
+            <tr>
+                <td>Hội thi văn nghệ quần chúng</td>
+                <td>Thành phố Hồ Chí Minh</td>
+                <td>Từ ngày 25-30 tháng 12/2025</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <form class="register-form">
+        <h3>Đăng ký Tham gia Sự kiện</h3>
+
+        <label for="name">Họ và Tên</label>
+        <input type="text" id="name" name="name" placeholder="Nhập Họ Tên ..." />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Nhập Email ..." />
+
+        <label for="phone">Số điện thoại</label>
+        <input type="text" id="phone" name="phone" placeholder="Nhập SĐT ..." />
+
+        <label for="event">Chọn sự kiện</label>
+        <select name="event" id="event">
+            <option value="0" disabled>--- Chọn sự kiện ---</option>
+            <option value="1">Hội thi tay nghề điêu khắc</option>
+            <option value="2">Triển lãm tranh sơn mài</option>
+            <option value="3">Hội thi bánh dân gian Nam Bộ</option>
+            <option value="4">Hội thi văn nghệ quần chúng</option>
+        </select>
+        
+        <label for="note">Ghi chú thêm</label>
+        <textarea name="note" id="note" rows="3"></textarea>
+
+        <button type="submit">Đăng ký ngay</button>
+    </form>
+</body>
+</html>
