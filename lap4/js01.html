@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bảng cửu chương</title>
+    <!-- Nhúng file CSS (nếu em tách file) hoặc đặt trong thẻ <style> -->
+    <style>
+        /* Toàn bộ bảng bọc viền xanh */
+        #wrapper {
+            border: 2px solid #5a82c4; 
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 15px; /* Khoảng cách từ viền xanh vào nội dung bên trong */
+        }
+
+        /* Tiêu đề in đậm */
+        .title {
+            text-align: center;
+            font-weight: bold; 
+            font-size: 24px;
+            font-family: "Times New Roman", serif; /* Giống font trong ảnh */
+            margin-bottom: 15px; /* Đẩy khu vực số xuống một chút */
+        }
+
+        /* Bảng chứa số bọc viền */
+        #container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border: 2px solid #888; /* Viền xám bọc quanh toàn bộ khu vực số */
+        }
+
+        /* Mỗi bảng số có viền riêng và căn giữa */
+        .table-box {
+            border: 1px solid #aaa; /* Viền xám nhạt cho từng ô */
+            padding: 15px;
+            text-align: center; /* Căn giữa nội dung từng dòng */
+            line-height: 1.6;
+        }
+    </style>
+
+    <!-- Nhúng file JS -->
+    <script src="../js/js01.js"></script> 
+</head>
+
+<body onload="taoBangCuuChuong()">
+    <!-- Hộp lớn nhất bọc ngoài cùng -->
+    <div id="wrapper">
+        <div class="title">BẢNG CỬU CHƯƠNG</div>
+        
+        <!-- Hộp chứa lưới các phép tính -->
+        <div id="container"></div>
+    </div>
+</body>
+</html>
